@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shows what is done and what is left in GUIDE.md. Never changes cluster resources.
+"""Shows what is done and what is left in README.md. Never changes cluster resources.
 
 Exit codes: 0 all done, 1 work left, 2 could not check.
 Environment: FRONTEND_NS, BACKEND_NS, CLUSTER (default: frontend, backend, minikube).
@@ -29,7 +29,7 @@ class CheckerError(Exception):
 
 
 class Step(IntEnum):
-    """Step numbers in GUIDE.md."""
+    """Step numbers in README.md."""
 
     NAMESPACES = 1
     FRONTEND = 2
@@ -481,7 +481,7 @@ GREEN, YELLOW, BOLD, RESET = "\033[32m", "\033[33m", "\033[1m", "\033[0m"
 def render(report: Report, *, colour: bool) -> str:
     summary = f"{report.done_count} done, {report.left_count} left."
     blocks = [_render_section(section, colour) for section in report.sections]
-    return "\n\n".join([*blocks, f"{_paint(summary, BOLD, colour)} Steps are in GUIDE.md"])
+    return "\n\n".join([*blocks, f"{_paint(summary, BOLD, colour)} Steps are in README.md"])
 
 
 def _render_section(section: Section, colour: bool) -> str:
