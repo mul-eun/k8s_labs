@@ -1,0 +1,4 @@
+# Secret manifests hold credentials that are only base64-encoded, never encrypted.
+*secret*.yaml
+*secret*.yml
+.env
