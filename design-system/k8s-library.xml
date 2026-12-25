@@ -1,0 +1,191 @@
+<mxlibrary>[
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=none;strokeColor=#64748B;strokeWidth=2;align=left;verticalAlign=top;spacingLeft=12;spacingTop=6;fontSize=14;fontStyle=1;\" value=\"K8s cluster\" vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"480\" height=\"320\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 480,
+  "h": 320,
+  "aspect": "fixed",
+  "title": "Cluster"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=none;strokeColor=#64748B;dashed=1;strokeWidth=2;align=left;verticalAlign=top;spacingLeft=46;spacingTop=4;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Namespace&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-namespace&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"340\" height=\"240\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=ns;fillColor=#64748B;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"8\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 340,
+  "h": 240,
+  "aspect": "fixed",
+  "title": "Namespace"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#F8FAFC;strokeColor=#326CE5;fontColor=#1F2937;align=left;verticalAlign=top;spacingLeft=46;spacingTop=4;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Deployment&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-app&amp;lt;/b&amp;gt; &amp;amp;nbsp;replicas: 3' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"240\" height=\"160\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=deploy;fillColor=#326CE5;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"8\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 240,
+  "h": 160,
+  "aspect": "fixed",
+  "title": "Deployment"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#F8FAFC;strokeColor=#326CE5;fontColor=#1F2937;align=left;verticalAlign=top;spacingLeft=46;spacingTop=4;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;StatefulSet&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-app&amp;lt;/b&amp;gt; &amp;amp;nbsp;replicas: 3' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"240\" height=\"160\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=sts;fillColor=#326CE5;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"8\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 240,
+  "h": 160,
+  "aspect": "fixed",
+  "title": "StatefulSet"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#EAF1FE;strokeColor=#326CE5;fontColor=#1F2937;align=left;verticalAlign=top;spacingLeft=46;spacingTop=4;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Pod&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-pod&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"40\" y=\"0\" width=\"165\" height=\"68\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=pod;fillColor=#326CE5;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"10\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-label\" parent=\"a\" style=\"whiteSpace=wrap;html=1;shape=label;rounded=1;arcSize=50;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTMgM2g4LjVsOS41IDkuNS04LjUgOC41TDMgMTEuNXoiIGZpbGw9IiNBMTYyMDciIHN0cm9rZT0iI0ExNjIwNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNy42IiBjeT0iNy42IiByPSIxLjkiIGZpbGw9IiNmZmYiLz48L3N2Zz4=;imageAlign=left;imageVerticalAlign=middle;imageWidth=13;imageHeight=13;spacing=0;spacingLeft=24;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#713F12;strokeColor=#A16207;fillColor=#FEF9C3;\" value=\"app=my-app\" vertex=\"1\"&gt;&lt;mxGeometry x=\"44\" y=\"40\" width=\"100\" height=\"22\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-port\" parent=\"a\" style=\"whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#B42318;strokeWidth=2;fontColor=#B42318;fontStyle=1;\" value=\"8080\" vertex=\"1\"&gt;&lt;mxGeometry x=\"-40\" y=\"22\" width=\"40\" height=\"24\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 205,
+  "h": 68,
+  "aspect": "fixed",
+  "title": "Pod with label and port"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=none;strokeColor=#326CE5;fontColor=#1F2937;align=left;verticalAlign=top;spacingLeft=46;spacingTop=4;dashed=1;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Pod&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;pod 4, 5 ... N&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"40\" y=\"0\" width=\"165\" height=\"68\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=pod;fillColor=#326CE5;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"10\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-label\" parent=\"a\" style=\"whiteSpace=wrap;html=1;shape=label;rounded=1;arcSize=50;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTMgM2g4LjVsOS41IDkuNS04LjUgOC41TDMgMTEuNXoiIGZpbGw9IiNBMTYyMDciIHN0cm9rZT0iI0ExNjIwNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNy42IiBjeT0iNy42IiByPSIxLjkiIGZpbGw9IiNmZmYiLz48L3N2Zz4=;imageAlign=left;imageVerticalAlign=middle;imageWidth=13;imageHeight=13;spacing=0;spacingLeft=24;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#713F12;strokeColor=#A16207;fillColor=#FEF9C3;\" value=\"app=my-app\" vertex=\"1\"&gt;&lt;mxGeometry x=\"44\" y=\"40\" width=\"100\" height=\"22\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-port\" parent=\"a\" style=\"whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#B42318;strokeWidth=2;fontColor=#B42318;fontStyle=1;dashed=1;\" value=\"8080\" vertex=\"1\"&gt;&lt;mxGeometry x=\"-40\" y=\"22\" width=\"40\" height=\"24\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 205,
+  "h": 68,
+  "aspect": "fixed",
+  "title": "More pods (scaling)"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#FFF1E6;strokeColor=#C2570C;fontColor=#1F2937;align=left;verticalAlign=top;spacingLeft=46;spacingTop=4;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Service&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-service&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;type: ClusterIP&amp;lt;br&amp;gt;port: &amp;lt;b&amp;gt;&amp;lt;font color=\"#B42318\"&amp;gt;80&amp;lt;/font&amp;gt;&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;targetPort: &amp;lt;b&amp;gt;&amp;lt;font color=\"#B42318\"&amp;gt;8080&amp;lt;/font&amp;gt;&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"36\" y=\"0\" width=\"190\" height=\"130\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=svc;fillColor=#C2570C;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"10\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-selector\" parent=\"a\" style=\"whiteSpace=wrap;html=1;shape=label;rounded=1;arcSize=50;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTMgM2g4LjVsOS41IDkuNS04LjUgOC41TDMgMTEuNXoiIGZpbGw9IiNBMTYyMDciIHN0cm9rZT0iI0ExNjIwNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNy42IiBjeT0iNy42IiByPSIxLjkiIGZpbGw9IiNmZmYiLz48L3N2Zz4=;imageAlign=left;imageVerticalAlign=middle;imageWidth=13;imageHeight=13;spacing=0;spacingLeft=24;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#713F12;strokeColor=#A16207;fillColor=#FFFFFF;dashed=1;\" value=\"selector: app=my-app\" vertex=\"1\"&gt;&lt;mxGeometry x=\"10\" y=\"98\" width=\"170\" height=\"22\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-port\" parent=\"a\" style=\"whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#B42318;strokeWidth=2;fontColor=#B42318;fontStyle=1;\" value=\"80\" vertex=\"1\"&gt;&lt;mxGeometry x=\"-36\" y=\"53\" width=\"36\" height=\"24\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 226,
+  "h": 130,
+  "aspect": "fixed",
+  "title": "Service with ports and selector"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#EAF1FE;strokeColor=#326CE5;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Pod&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-pod&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=pod;fillColor=#326CE5;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "Pod"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#EAF1FE;strokeColor=#326CE5;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Job&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-job&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=job;fillColor=#326CE5;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "Job"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#EAF1FE;strokeColor=#326CE5;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;CronJob&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-cronjob&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=cronjob;fillColor=#326CE5;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "CronJob"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#FFF1E6;strokeColor=#C2570C;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Service&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-svc&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=svc;fillColor=#C2570C;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "Service"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#FFF1E6;strokeColor=#C2570C;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Ingress&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-ing&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=ing;fillColor=#C2570C;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "Ingress"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#FFF1E6;strokeColor=#C2570C;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;NetworkPolicy&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-netpol&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=netpol;fillColor=#C2570C;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "NetworkPolicy"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#F3EEFF;strokeColor=#7C3AED;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;ConfigMap&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-cm&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=cm;fillColor=#7C3AED;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "ConfigMap"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#F3EEFF;strokeColor=#7C3AED;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;Secret&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-secret&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=secret;fillColor=#7C3AED;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "Secret"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#E6F6F4;strokeColor=#0F766E;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;PersistentVolumeClaim&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-pvc&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=pvc;fillColor=#0F766E;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "PersistentVolumeClaim"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#E6F6F4;strokeColor=#0F766E;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;PersistentVolume&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-pv&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=pv;fillColor=#0F766E;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "PersistentVolume"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=1;absoluteArcSize=1;arcSize=12;container=1;collapsible=0;fillColor=#E6F6F4;strokeColor=#0F766E;fontColor=#1F2937;align=left;verticalAlign=middle;spacingLeft=46;\" value='&amp;lt;font style=\"font-size:10px\"&amp;gt;StorageClass&amp;lt;/font&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;my-sc&amp;lt;/b&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"190\" height=\"56\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"a-icon\" parent=\"a\" style=\"sketch=0;html=1;aspect=fixed;shape=mxgraph.kubernetes.icon;prIcon=sc;fillColor=#0F766E;strokeColor=#ffffff;\" value=\"\" vertex=\"1\" connectable=\"0\"&gt;&lt;mxGeometry x=\"10\" y=\"14\" width=\"30\" height=\"29\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 190,
+  "h": 56,
+  "aspect": "fixed",
+  "title": "StorageClass"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;shape=label;rounded=1;arcSize=50;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTMgM2g4LjVsOS41IDkuNS04LjUgOC41TDMgMTEuNXoiIGZpbGw9IiNBMTYyMDciIHN0cm9rZT0iI0ExNjIwNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNy42IiBjeT0iNy42IiByPSIxLjkiIGZpbGw9IiNmZmYiLz48L3N2Zz4=;imageAlign=left;imageVerticalAlign=middle;imageWidth=13;imageHeight=13;spacing=0;spacingLeft=24;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#713F12;strokeColor=#A16207;fillColor=#FEF9C3;\" value=\"app=my-app\" vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"100\" height=\"22\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 100,
+  "h": 22,
+  "aspect": "fixed",
+  "title": "Label"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;shape=label;rounded=1;arcSize=50;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTMgM2g4LjVsOS41IDkuNS04LjUgOC41TDMgMTEuNXoiIGZpbGw9IiNBMTYyMDciIHN0cm9rZT0iI0ExNjIwNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNy42IiBjeT0iNy42IiByPSIxLjkiIGZpbGw9IiNmZmYiLz48L3N2Zz4=;imageAlign=left;imageVerticalAlign=middle;imageWidth=13;imageHeight=13;spacing=0;spacingLeft=24;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;fontColor=#713F12;strokeColor=#A16207;fillColor=#FFFFFF;dashed=1;\" value=\"selector: app=my-app\" vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"160\" height=\"22\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 160,
+  "h": 22,
+  "aspect": "fixed",
+  "title": "Selector"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#B42318;strokeWidth=2;fontColor=#B42318;fontStyle=1;\" value=\"80\" vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"40\" height=\"24\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 40,
+  "h": 24,
+  "aspect": "fixed",
+  "title": "Port"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontSize=12;fontStyle=2;\" value=\"Short note that explains something the diagram cannot show.\" vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"240\" height=\"34\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 240,
+  "h": 34,
+  "aspect": "fixed",
+  "title": "Note"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" style=\"text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontSize=12;\" value='&amp;lt;font face=\"Courier New\"&amp;gt;kubectl get pods -n my-namespace&amp;lt;/font&amp;gt;' vertex=\"1\"&gt;&lt;mxGeometry x=\"0\" y=\"0\" width=\"300\" height=\"20\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 300,
+  "h": 20,
+  "aspect": "fixed",
+  "title": "Command"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" edge=\"1\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=classic;\"&gt;&lt;mxGeometry relative=\"1\" as=\"geometry\"&gt;&lt;mxPoint x=\"0\" y=\"5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"120\" y=\"5\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 120,
+  "h": 10,
+  "aspect": "fixed",
+  "title": "Arrow: Traffic"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" edge=\"1\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=classic;dashed=1;\"&gt;&lt;mxGeometry relative=\"1\" as=\"geometry\"&gt;&lt;mxPoint x=\"0\" y=\"5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"120\" y=\"5\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 120,
+  "h": 10,
+  "aspect": "fixed",
+  "title": "Arrow: Possible traffic"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" edge=\"1\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.5;endArrow=open;dashed=1;dashPattern=2 3;strokeColor=#7C3AED;\"&gt;&lt;mxGeometry relative=\"1\" as=\"geometry\"&gt;&lt;mxPoint x=\"0\" y=\"5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"120\" y=\"5\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 120,
+  "h": 10,
+  "aspect": "fixed",
+  "title": "Arrow: Uses or mounts"
+ },
+ {
+  "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"a\" parent=\"1\" edge=\"1\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=1.5;endArrow=oval;endFill=1;dashed=1;strokeColor=#A16207;\"&gt;&lt;mxGeometry relative=\"1\" as=\"geometry\"&gt;&lt;mxPoint x=\"0\" y=\"5\" as=\"sourcePoint\"/&gt;&lt;mxPoint x=\"120\" y=\"5\" as=\"targetPoint\"/&gt;&lt;/mxGeometry&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+  "w": 120,
+  "h": 10,
+  "aspect": "fixed",
+  "title": "Arrow: Selects by label"
+ }
+]</mxlibrary>
