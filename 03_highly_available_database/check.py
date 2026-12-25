@@ -4,7 +4,7 @@
 It never reads Secret values: it only looks at which Secrets the pods refer to.
 
 Exit codes: 0 all done, 1 work left, 2 could not check.
-Environment: LAB_NS, CLUSTER (default: lab02, minikube).
+Environment: LAB_NS, CLUSTER (default: lab03, minikube).
 
 It works in three phases: gather a Snapshot, evaluate it into a Report, render the Report.
 To add a check, write a function and list it in SECTIONS.
@@ -670,7 +670,7 @@ def parse_arguments() -> None:
 
 def gather() -> Snapshot:
     kubectl = Kubectl.for_cluster(
-        os.environ.get("CLUSTER", "minikube"), os.environ.get("LAB_NS", "lab02")
+        os.environ.get("CLUSTER", "minikube"), os.environ.get("LAB_NS", "lab03")
     )
     cluster = kubectl.read_cluster()
     postgres = cluster.postgres

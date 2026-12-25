@@ -1,4 +1,4 @@
-# 02: Highly available database environment
+# 03: Highly available database environment
 
 Build an application backend that uses PostgreSQL and Redis.
 
@@ -14,7 +14,7 @@ Images: `postgres:17`, `redis:7-alpine`, `hashicorp/http-echo` (a placeholder ba
 ## Build
 
 ### 1. Namespace
-- **Goal:** a `lab02` namespace that holds everything in this lab.
+- **Goal:** a `lab03` namespace that holds everything in this lab.
 - **Why:** it keeps the lab apart from your other work, and the last challenge needs a boundary to protect.
 - **Docs:** [Namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/)
 
@@ -87,7 +87,7 @@ Predict the result before you try each one. The script checks 13 and 14, which l
 - **Watch:** with several nodes, where does the volume live? See [minikube persistent volumes](https://minikube.sigs.k8s.io/docs/handbook/persistent_volumes/).
 
 ### 14. Block access from other namespaces
-- **Question:** how do you let in pods from `lab02` and nobody else?
+- **Question:** how do you let in pods from `lab03` and nobody else?
 - **Docs:** [Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/), [Declare Network Policy](https://kubernetes.io/docs/tasks/administer-cluster/declare-network-policy/), [minikube network policy](https://minikube.sigs.k8s.io/docs/handbook/network_policy/)
 - **Watch:** the script reads the policy, but cannot tell whether your cluster enforces it. A default minikube does not. Test it from a pod in another namespace.
 

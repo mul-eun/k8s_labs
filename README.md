@@ -18,7 +18,20 @@ Run an nginx frontend and a small HTTP API in separate namespaces, then reach th
 - **DNS:** how to call a Service from another namespace
 - **Debugging:** how to tell a DNS problem from a port problem using curl's errors
 
-### [02: Highly available database environment](02_highly_available_database)
+### [02: Who runs where?](02_who_runs_where)
+
+Place pods on a 4-node cluster, then break nodes, limits and the scheduler to see what the cluster repairs by itself.
+
+**What it teaches**
+
+- **Taints, tolerations and affinity:** how nodes refuse pods, and how pods choose nodes
+- **DaemonSets:** how to run one pod on every node
+- **Requests and limits:** what the scheduler counts, and what happens when a container uses too much memory
+- **Priority:** who has to leave when a node is full
+- **Admission control:** how a LimitRange changes pods as they are created
+- **Static pods:** how the control plane runs, and what still works without a scheduler
+
+### [03: Highly available database environment](03_highly_available_database)
 
 Run PostgreSQL and Redis behind a placeholder backend, then find out what happens to the data when pods and volumes go away.
 
@@ -36,4 +49,4 @@ Run PostgreSQL and Redis behind a placeholder backend, then find out what happen
 2. Run `./check.py` in that folder to see what is done and what is left.
 3. If you get stuck, compare your work with `solution/`, if the lab has one yet.
 
-You need [minikube](https://minikube.sigs.k8s.io/docs/start/), [kubectl](https://kubernetes.io/docs/tasks/tools/) and Python 3.12 or newer.
+You need [minikube](https://minikube.sigs.k8s.io/docs/start/), [kubectl](https://kubernetes.io/docs/tasks/tools/) and Python 3.12 or newer. Lab 02 also needs [Docker](https://docs.docker.com/get-started/get-docker/).
