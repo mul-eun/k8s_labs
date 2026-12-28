@@ -272,7 +272,7 @@ def _run(arguments: list[str]) -> subprocess.CompletedProcess[str]:
     except FileNotFoundError as error:
         raise CheckerError("kubectl not found") from error
     except subprocess.TimeoutExpired as error:
-        raise CheckerError("kubectl timed out. Is minikube running?") from error
+        raise CheckerError("kubectl timed out. Is the cluster running?") from error
 
 
 def _read_json(arguments: list[str]) -> Json:

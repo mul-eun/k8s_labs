@@ -49,4 +49,13 @@ Run PostgreSQL and Redis behind a placeholder backend, then find out what happen
 2. Run `./check.py` in that folder to see what is done and what is left.
 3. If you get stuck, compare your work with `solution/`, if the lab has one yet.
 
-You need [minikube](https://minikube.sigs.k8s.io/docs/start/), [kubectl](https://kubernetes.io/docs/tasks/tools/) and Python 3.12 or newer. Lab 02 also needs [Docker](https://docs.docker.com/get-started/get-docker/).
+You need a cluster, [kubectl](https://kubernetes.io/docs/tasks/tools/) and Python 3.12 or newer. The labs use [minikube](https://minikube.sigs.k8s.io/docs/start/) by default. With minikube, lab 02 also needs [Docker](https://docs.docker.com/get-started/get-docker/).
+
+## Use your own cluster
+
+The labs also work on a [kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/) cluster, even with a single node. Use one you can afford to break.
+
+- **Cluster name:** the scripts refuse to check a cluster they do not expect, so tell them its name. kubeadm calls it `kubernetes` by default: `CLUSTER=kubernetes ./check.py`.
+- **Labs 01 and 03 on a single node:** [let pods run on the control plane](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/#control-plane-node-isolation).
+- **Lab 02:** needs one control plane and three workers. With a single node, add [simulated workers](simulated-workers).
+- **Lab 03:** kubeadm does not include storage. Install a provisioner, such as [local-path-provisioner](https://github.com/rancher/local-path-provisioner), or create the PersistentVolume yourself. Network policies need a network plugin that enforces them, such as Calico.
