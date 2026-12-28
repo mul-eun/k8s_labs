@@ -5,16 +5,20 @@ Decide which node each pod runs on, then break things and watch the cluster repa
 Each step says what to reach, why it matters, and which docs to read. It does not give the solution.
 Run `./check.py` at any point to see what is done and what is left.
 
-**You need:** [minikube](https://minikube.sigs.k8s.io/docs/start/), [Docker](https://docs.docker.com/get-started/get-docker/), [kubectl](https://kubernetes.io/docs/tasks/tools/) and Python 3.12 or newer.
+**You need:** [kubectl](https://kubernetes.io/docs/tasks/tools/), Python 3.12 or newer, and one of these clusters:
+- **minikube:** [minikube](https://minikube.sigs.k8s.io/docs/start/) and [Docker](https://docs.docker.com/get-started/get-docker/)
+- **Your own kubeadm cluster:** one control plane and three workers. With a single node, add [simulated workers](../simulated-workers).
 
 Images: `nginx:alpine`, `busybox:stable`
 
-> **Use a separate cluster.** This lab breaks nodes and stops the scheduler, so do not run it on a cluster you care about. The script expects a minikube profile named `lab02`.
+> **Use a separate cluster.** This lab breaks nodes and stops the scheduler, so do not run it on a cluster you care about. The script expects a cluster named `lab02`. For another name, set `CLUSTER`: a kubeadm cluster is usually `CLUSTER=kubernetes ./check.py`.
 
 ## Build
 
 ### 1. Cluster
-- **Goal:** a minikube profile named `lab02` with 4 nodes, all ready: one control plane and three workers. Use the Docker driver: with qemu2's built-in network, the nodes cannot reach each other.
+- **Goal:** 4 nodes, all ready: one control plane and three workers.
+- **With minikube:** use a profile named `lab02` and the Docker driver. With qemu2's built-in network, the nodes cannot reach each other.
+- **With one kubeadm node:** follow [simulated workers](../simulated-workers), which also covers `metrics-server` for step 6.
 - **Why:** scheduling only gets interesting when the scheduler has a choice.
 - **Docs:** [minikube multi-node](https://minikube.sigs.k8s.io/docs/tutorials/multi_node/), [minikube start](https://minikube.sigs.k8s.io/docs/commands/start/), [qemu2 networking](https://minikube.sigs.k8s.io/docs/drivers/qemu/)
 - **Think about:** which cluster does `kubectl` talk to after you create a second one?
@@ -47,7 +51,7 @@ Images: `nginx:alpine`, `busybox:stable`
 - **Goal:** CPU and memory requests and limits on every container in this lab, and a `metrics-server` that lets you compare them with `kubectl top`.
 - **Why:** the scheduler places pods by their requests, not by what they really use. Limits cap what they can use.
 - **Docs:** [Resource Management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/), [Resource metrics pipeline](https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/), [minikube addons](https://minikube.sigs.k8s.io/docs/handbook/addons/)
-- **Think about:** what does "Allocatable" say in `kubectl describe node`? With the Docker driver, every node may report the whole machine.
+- **Think about:** what does "Allocatable" say in `kubectl describe node`? With minikube's Docker driver, every node may report the whole machine.
 
 ### 7. Manifests
 - **Goal:** every workload lives in a YAML file in this folder, and each namespaced resource names its namespace.
@@ -67,6 +71,7 @@ Predict the result before you try each one. The script checks 10 and 12, which l
 - **Question:** what stops the container, and what happens next? Find the reason and the exit code.
 - **Docs:** [Assign Memory Resources](https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/), [Determine the Reason for Pod Failure](https://kubernetes.io/docs/tasks/debug/debug-application/determine-reason-pod-failure/), [kubectl logs](https://kubernetes.io/docs/reference/kubectl/generated/kubectl_logs/)
 - **Watch:** print a line, wait about 15 seconds, then use the memory. Read the logs of the container that crashed while its replacement is still running. If it crashes at once, those logs may already be gone.
+- **With simulated workers:** run this pod on the control plane. Nothing really runs on the workers.
 - **Afterwards:** delete the pod.
 
 ### 10. Push another pod out
@@ -87,7 +92,7 @@ Predict the result before you try each one. The script checks 10 and 12, which l
 - **Watch:** compare your YAML with what the cluster stored. Do pods that already ran change too?
 
 ### 13. Stop the scheduler
-- **Question:** move `kube-scheduler.yaml` out of `/etc/kubernetes/manifests` on the control plane. What happens to running pods, and to new ones? Then get a new pod running anyway.
+- **Question:** move `kube-scheduler.yaml` out of `/etc/kubernetes/manifests` on the control plane (use SSH, or `minikube ssh`). What happens to running pods, and to new ones? Then get a new pod running anyway.
 - **Docs:** [Static Pods](https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/), [minikube ssh](https://minikube.sigs.k8s.io/docs/commands/ssh/), [nodeName](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#nodename)
 - **Watch:** try deleting the scheduler's pod with `kubectl` first. What brings it back?
 - **Afterwards:** move the file back. Keep it on the control plane, but not in `/tmp`, which may not survive a restart.
@@ -98,7 +103,9 @@ Predict the result before you try each one. The script checks 10 and 12, which l
 - **Goal:** the scheduler runs, no worker has a taint you did not plan, and nothing in `lab02` is stuck.
 - **Why:** a forgotten taint or a missing scheduler looks like a new bug the next time you open the lab.
 
-When you have finished the lab, delete its cluster with `minikube delete -p lab02`. That removes everything in it, but not your files.
+When you have finished the lab:
+- **With minikube:** delete the cluster with `minikube delete -p lab02`. That removes everything in it, but not your files.
+- **With your own cluster:** delete the `lab02` namespace and your PriorityClass. Remove the simulated workers, or the labels and taints you put on real ones.
 
 ## When something fails
 

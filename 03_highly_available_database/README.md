@@ -5,7 +5,7 @@ Build an application backend that uses PostgreSQL and Redis.
 Each step says what to reach, why it matters, and which docs to read. It does not give the solution.
 Run `./check.py` at any point to see what is done and what is left.
 
-**You need:** [minikube](https://minikube.sigs.k8s.io/docs/start/), [kubectl](https://kubernetes.io/docs/tasks/tools/) and Python 3.12 or newer.
+**You need:** a cluster ([minikube](https://minikube.sigs.k8s.io/docs/start/) or [your own](../README.md#use-your-own-cluster)), [kubectl](https://kubernetes.io/docs/tasks/tools/) and Python 3.12 or newer.
 
 Images: `postgres:17`, `redis:7-alpine`, `hashicorp/http-echo` (a placeholder backend)
 
